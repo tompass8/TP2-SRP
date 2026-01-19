@@ -1,7 +1,7 @@
-import model.Facture;
-import model.Devis;
-import presentation.ImprimanteConsole;
-import persistence.SauvegardeFichier;
+import SRP.model.Facture;
+import SRP.model.Devis;
+import SRP.presentation.ImprimanteConsole;
+import SRP.persistence.SauvegardeFichier;
 
 public class Main {
     public static void main(String[] args) {

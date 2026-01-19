@@ -1,4 +1,4 @@
-package model;
+package SRP.model;
 
 public class Devis extends Document {
 

@@ -1,4 +1,4 @@
-package model;
+package SRP.model;
 
 // Classe abstraite : on ne peut pas créer un "Document" vide, ce sera soit une Facture, soit un Devis.
 public abstract class Document {

@@ -1,7 +1,7 @@
-package presentation;
+package SRP.presentation;
 
-import model.Document;
-import service.CalculateurTVA;
+import SRP.model.Document;
+import SRP.service.CalculateurTVA;
 
 public class ImprimanteConsole {
 

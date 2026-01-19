@@ -1,4 +1,4 @@
-package model;
+package SRP.model;
 
 public class Facture extends Document {
 

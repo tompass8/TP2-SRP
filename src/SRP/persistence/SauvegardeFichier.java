@@ -1,6 +1,6 @@
-package persistence;
+package SRP.persistence;
 
-import model.Document;
+import SRP.model.Document;
 import java.io.FileWriter;
 import java.io.IOException;
 
